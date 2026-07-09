@@ -25,7 +25,8 @@ th{background: #512da8; color: white}
 
 <h2>Catalogo</h2>
 <form asp-action="Agregar" method="post">
-<select name="nombre">
+<label for="producto">Producto:</label>
+<select name="nombre" id="producto">
 @foreach (var item in catalogo)
 {
     <option value="@item">@item</option>
