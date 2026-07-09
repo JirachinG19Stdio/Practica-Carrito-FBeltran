@@ -19,7 +19,8 @@ th { background:#f49b32; color: white }
 
 <h2>Catalogo</h2>
 <form th:action="@{/carrito/agregar}" method="post">
-<select name="nombre">
+<label for="producto">Producto:</label>
+<select name="nombre" id="producto">
 <option th:each="item : ${catalogo}" th:value="${item}" th:text="${item}"></option>
 </select>
 <button class="btn btn-add">Agregar al carrito</button>
